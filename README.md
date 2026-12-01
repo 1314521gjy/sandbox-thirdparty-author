@@ -18,7 +18,7 @@
 - action: `sandbox-hello:hello`（任意节点悬浮工具条 → “沙箱问候”，创建一张文本测试卡）
 - permissions: network 无、secrets 无、storage=plugin、fs 无
 - raw: https://raw.githubusercontent.com/1314521gjy/sandbox-thirdparty-author/main/sandbox-hello.js
-- sha256: `e935dc8086e666ffadae932b84a06b6344055d164b11be41172e8c48f9bf8d53`
+- sha256: `eb793619828f2fbaf3c2cf64155abe292b25f848ab146b2574ad3f72a01ebf19`
 
 ## 验证
 
