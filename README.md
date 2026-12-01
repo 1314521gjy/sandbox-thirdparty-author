@@ -10,6 +10,7 @@
 - `plugin.json`：插件清单（id/version/engines/permissions/contributes）。
 - `SHA256SUMS`：发行文件校验和。
 - 本仓不包含画布核心源码；发行 URL 指向 `sandbox-hello.js`。
+- GitHub raw 的 `main` 地址在推送后可能因 CDN 缓存短暂返回旧文件；catalog 使用 commit pin 以保证 sha256 对齐。
 
 ## 插件
 
@@ -17,7 +18,7 @@
 - version: `0.1.0`
 - action: `sandbox-hello:hello`（任意节点悬浮工具条 → “沙箱问候”，创建一张文本测试卡）
 - permissions: network 无、secrets 无、storage=plugin、fs 无
-- raw: https://raw.githubusercontent.com/1314521gjy/sandbox-thirdparty-author/main/sandbox-hello.js
+- raw（release pin）: https://raw.githubusercontent.com/1314521gjy/sandbox-thirdparty-author/7cc9053cd4cdfbf01a44e9c973f01c816aac8c78/sandbox-hello.js
 - sha256: `eb793619828f2fbaf3c2cf64155abe292b25f848ab146b2574ad3f72a01ebf19`
 
 ## 验证
